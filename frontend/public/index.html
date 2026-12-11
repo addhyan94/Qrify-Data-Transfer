@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description"
+    content="Qrify makes file sharing simple. Send files using a QR code, transfer directly between devices, and keep your files in their original quality.">
+  <meta name="keywords"
+    content="QR file transfer, send files online, share files by QR code, fast file sharing, local file transfer">
+  <meta property="og:title" content="Qrify | Scan. Send. Done.">
+  <meta property="og:description" content="Share files with a QR code. Fast, simple and secure file transfer.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://qrify.secureserv.in/">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" href="/assets/images/qrify-logo.png">
+  <link rel="apple-touch-icon" href="/assets/images/qrify-logo.png">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <title>Qrify | Scan. Send. Done.</title>
+</head>
+
+<body>
+  <div class="offline-banner" id="offlineBanner" role="status">
+    <span class="status-dot"></span> You're offline. Website is available locally.
+  </div>
+
+  <header class="navbar">
+    <a class="brand" href="/" aria-label="Qrify home">
+      <img src="/assets/images/qrify-logo.png" alt="Qrify logo">
+      <span>Qrify</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="online-status" id="onlineStatus">
+        <span class="status-dot"></span> Online
+      </span>
+      <div class="visitor-counter">
+        <span id="visitorCount">...</span>
+        <small>Visitors</small>
+      </div>
+
+      <button class="install-btn" id="installBtn" hidden>Install app</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-tag"><span></span> SIMPLE FILE SHARING</div>
+      <h1>Share files.<br><span>Without the hassle.</span></h1>
+      <p class="hero-description">
+        Send files from one device to another with a simple QR code.
+        No phone number. No complicated setup.
+      </p>
+
+      <div class="hero-actions">
+        <a href="/send.html" class="primary-btn">Start sending <span>↗</span></a>
+        <a href="/receive.html" class="secondary-btn">Receive files</a>
+      </div>
+
+      <div class="hero-note">
+        <span>✓</span> Original quality
+        <span>✓</span> Multiple file types
+        <span>✓</span> Up to 15 GB
+      </div>
+
+      <div class="transfer-preview">
+        <div class="preview-top">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <span>QRIFY TRANSFER</span>
+          <span class="preview-secure">● READY</span>
+        </div>
+        <div class="preview-content">
+          <div class="file-icon">↥</div>
+          <h3>Your files, ready to travel.</h3>
+          <p>Choose a file and generate a QR code.</p>
+          <div class="preview-qr">
+            <div class="qr-placeholder">
+              <span>QR</span>
+            </div>
+            <div>
+              <strong>Scan to receive</strong>
+              <small>Your transfer link will appear here.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading">
+        <span class="eyebrow">MADE FOR EVERYDAY SHARING</span>
+        <h2>Everything you need.<br><span>Nothing you don't.</span></h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">▦</div>
+          <h3>QR code sharing</h3>
+          <p>Generate a transfer link and let the receiver scan it with their camera.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">↗</div>
+          <h3>Original quality</h3>
+          <p>Share photos, videos and documents without intentionally reducing quality.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⌁</div>
+          <h3>Local transfer</h3>
+          <p>We're building direct device-to-device sharing for supported devices.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◉</div>
+          <h3>Works offline</h3>
+          <p>Install Qrify once and reopen its cached interface when you're offline.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how section" id="how">
+      <div class="section-heading">
+        <span class="eyebrow">THREE SIMPLE STEPS</span>
+        <h2>Scan. Send. <span>Done.</span></h2>
+      </div>
+      <div class="steps">
+        <div><b>01</b>
+          <h3>Select files</h3>
+          <p>Choose what you want to share.</p>
+        </div>
+        <div><b>02</b>
+          <h3>Show the QR</h3>
+          <p>Qrify creates a unique transfer link.</p>
+        </div>
+        <div><b>03</b>
+          <h3>Scan and receive</h3>
+          <p>The receiver opens the link and downloads the files.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="install-section">
+      <div>
+        <span class="eyebrow">YOUR DEVICES, ONE Qrify</span>
+        <h2>Make Qrify feel<br>like an app.</h2>
+        <p>Install it on a supported phone or computer for quick access.</p>
+      </div>
+      <button class="primary-btn" id="installCta">Install Qrify <span>↓</span></button>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="/">
+      <img src="/assets/images/qrify-logo.png" alt="">
+      <span>Qrify</span>
+    </a>
+    <p>SCAN. SEND. DONE.</p>
+    <small>© <span id="year"></span> Qrify. All rights reserved.</small>
+  </footer>
+
+  <script src="/assets/js/app.js" defer></script>
+</body>
+
+</html>
